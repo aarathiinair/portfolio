@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarathi Nair | Backend Engineer</title>
+</head>
+<body>
+
+  <nav>
+    <a href="#intro">AN</a>
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="intro">
+    <h1>Aarathi Nair.</h1>
+    <p>Backend engineer working in Python. I build services that take messy real-world input, apply the rules, and act on it reliably.</p>
+    <p class="location">Bengaluru, India</p>
+  </section>
+
+  <section id="work">
+    <h2>Work</h2>
+
+    <div class="entry">
+      <p class="date">Aug 2025 - Mar 2026</p>
+      <h3>Analyst, Software Development · KPMG India</h3>
+      <ul>
+        <li>Built modules for an incident-automation platform that turns roughly 500 daily monitoring alerts from three tools into Jira tickets and Microsoft Teams notifications for a German industrial manufacturer (Python, FastAPI, RabbitMQ, PostgreSQL).</li>
+        <li>Stopped short outages from raising false tickets by holding each new incident for a five-minute window and flagging devices that flap down and up within 30 minutes.</li>
+        <li>Made escalation safe under concurrency with an aged-incident monitor that locks rows using SELECT FOR UPDATE SKIP LOCKED, so parallel workers never raise the same Jira ticket twice.</li>
+        <li>Integrated the Jira REST API with asyncio so ticket creation never blocks message processing, and routed notifications to over twenty Teams channels by infrastructure group.</li>
+        <li>Made sure no alert is silently lost: failed messages are retried up to five times, then moved to a dead-letter queue and recorded in the database.</li>
+      </ul>
+      <p class="location">Bengaluru, India</p>
+    </div>
+
+    <div class="entry">
+      <p class="date">Feb 2025 - Jul 2025</p>
+      <h3>Software Development Intern · KPMG India</h3>
+      <ul>
+        <li>Built a multi-agent natural-language-to-SQL prototype with a small team on Google ADK and Gemini 2.5 Pro, where five agents interpret a plain-English question, generate BigQuery SQL, review and rewrite it, execute it and chart the result.</li>
+        <li>Added a session-level schema metadata cache with a 24-hour validity window, so agents check queries against table and column details without re-querying BigQuery.</li>
+      </ul>
+      <p class="location">Bengaluru, India</p>
+    </div>
+
+    <div class="entry">
+      <p class="date">Apr 2024 - Aug 2024</p>
+      <h3>Software Intern · SensEarly.ai</h3>
+      <ul>
+        <li>Built the data-collection service for a remote patient monitoring startup, pulling heart rate, ECG, sleep, SpO2, HRV and activity data from eight Fitbit Web API endpoints.</li>
+        <li>Kept collection running unattended with OAuth 2.0 token refresh, and normalised nested JSON into analysis-ready CSVs: 1,441 minute-level rows per device per day plus a 42-column daily summary.</li>
+      </ul>
+      <p class="location">Remote</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <!-- Add each personal project here once it is live on GitHub -->
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill-group">
+      <h3>Languages</h3>
+      <p>Python · SQL</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Backend</h3>
+      <p>FastAPI · REST APIs · asyncio · SQLAlchemy · RabbitMQ</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Databases</h3>
+      <p>PostgreSQL · Google BigQuery</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>AI</h3>
+      <p>Google ADK · Gemini API</p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Tools</h3>
+      <p>Git · Jira REST API · OAuth 2.0 · Claude Code</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <p class="label">Open to backend engineering roles</p>
+    <h2>Let's talk</h2>
+    <p>
+      <a href="mailto:YOUR_EMAIL_HERE">Email</a>
+      <a href="https://github.com/aarathiinair">GitHub</a>
+      <a href="https://www.linkedin.com/in/aarathii-nair">LinkedIn</a>
+    </p>
+  </section>
+
+</body>
+</html>
